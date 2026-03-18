@@ -1,0 +1,6 @@
+@import './styles/global.css';
+
+/* index.css is intentionally minimal: it only imports the consolidated
+   stylesheet at src/styles/global.css. Put component-level CSS files
+   next to components in src/components and import them from the
+   corresponding component files. */
